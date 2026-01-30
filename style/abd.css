@@ -1,0 +1,169 @@
+*{
+    margin: 0;
+}
+.box {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.box1 {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.box1 button {
+    padding: 10px 20px;
+    color: white;
+    background-color: lightgreen;
+    border-radius: 100px;
+    border: none;
+}
+
+.all {
+    display: flex;
+    justify-content: space-between;
+    padding: 1% 5%;
+    align-items: center;
+}
+
+.all1 {
+    display: flex;
+    justify-content: space-between;
+    padding: 1% 5%;
+    align-items: center;
+    font-size: 25px;
+}
+
+.span {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+}
+
+.spanho {
+    margin-left: 5%;
+}
+.allbox3-4 {
+    display: flex;
+    justify-content: space-between;
+    width: 560px;
+    color: white;
+    background-color: #35B168;
+    padding: 30px;
+    align-items: center;
+    border-radius: 10px;
+    background-color: #25C1D2;
+}
+
+.box3 h1 {
+    width: 110%;
+}
+
+.allbox3-4 button {
+    padding: 10px 20px;
+    background-color: white;
+    border-radius: 100px;
+    border: none;
+    margin-top: 20px;
+    
+}
+
+.all2 {
+    display: flex;
+    justify-content: space-between;
+    padding: 1% 5%;
+}
+.a{
+    display: flex;
+    justify-content: space-between;
+    font-size: 5px;
+
+}
+.all6 {
+    display: flex;
+    justify-content: space-between;
+    padding: 2% 5%;
+}
+
+.img {
+    width: 20%;
+}
+
+.img img {
+    width: 100%;
+}
+
+input {
+    width: 250px;
+    padding: 20px 40px;
+    border-radius: 100px;
+    background-color: #F1F5F8;
+}
+
+.allinput {
+    display: flex;
+    gap: 20px;
+}
+
+.all7 {
+    display: flex;
+    justify-content: space-between;
+    width: 85%;
+    margin: auto;
+    padding: 2% 5%;
+    border-radius: 50px;
+    align-items: center;
+    color: white;
+    font-size: 20px;
+    background-color: #272727;
+
+}
+
+.alll1 {
+    display: flex;
+    justify-content: space-between;
+    padding: 2% 5%;
+    background-color: #279A59;
+    color: white;
+    font-size: 20px;
+}
+
+.alll1 p {
+    margin: 10px;
+}
+.box3{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 80px;
+   
+}
+    @media (max-width:550px) {
+      .all {
+        display: none;
+    }
+
+    .all1 p {
+        display: none;
+    }
+    .all2{
+        display: flex;
+        flex-direction: column;
+        width: 7px;
+    }
+    .h1{
+        display: flex;
+        flex-direction: column;
+
+    }
+    .all7{
+        display: flex;
+        flex-direction: column;
+       
+    }
+
+
+
+
+   
