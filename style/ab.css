@@ -154,6 +154,9 @@ button{
         display: flex;
         flex-direction: column;
         text-align: center;
+        width: 100%;
+        margin: 5px .10px;
+        align-items: center;
     }
     .surush{
         display: flex;
@@ -163,7 +166,30 @@ button{
         display: flex;
         flex-direction: column;
     }
+    .abdul{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .abdulloimg{
+        width: 100%;
+
+
+     
+
+
+
+
+    }
+    .abdu{
+        text-align: center;
+    }
+    .ronaldo{
+        text-align: center;
+        margin: 1px 10px;
+    }
 }
+    
 
 
 
